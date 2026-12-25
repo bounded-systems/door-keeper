@@ -24,8 +24,8 @@ by the `*-mirror` checks (`nix flake check`) — the same pattern as claude-box:
 | Dir | Pinned input | Bump |
 |---|---|---|
 | `contract/` | [`ocap-provenance`](https://github.com/bounded-systems/ocap-provenance) `@28c7a85` | `nix flake update ocap-provenance` + `nix run .#sync-ocap-provenance` |
-| `lib/` | [`door-kit`](https://github.com/bounded-systems/door-kit) `@a3ae40e` | `nix flake update door-kit` + `nix run .#sync-door-kit` |
-| `guest-room/` | [`guest-room`](https://github.com/bounded-systems/guest-room) `@5bc85b6` | `nix flake update guest-room` + `nix run .#sync-guest-room` |
+| `lib/` | [`door-kit`](https://github.com/bounded-systems/door-kit) `@436b269` | `nix flake update door-kit` + `nix run .#sync-door-kit` |
+| `guest-room/` | [`guest-room`](https://github.com/bounded-systems/guest-room) `@e8cbeaa` | `nix flake update guest-room` + `nix run .#sync-guest-room` |
 
 Keep the `guest-room` rev in lockstep with `door-kit`'s.
 
